@@ -100,50 +100,53 @@ def build(specpath, do_render=False):
     write_wav(os.path.join(V, 'vo.wav'), vo)
     run('ffmpeg -v error -y -i %s -c:a libmp3lame -b:a 192k %s' % (os.path.join(V, 'vo.wav'), os.path.join(V, 'vo.mp3')))
 
-    # ---- 3. word timings (ASR anchors + script words)
-    tmp = os.path.join(V, 'vo16.wav')
-    run('ffmpeg -v error -y -i %s -ar 16000 -ac 1 %s' % (os.path.join(V, 'vo.wav'), tmp))
-    out = subprocess.run(['npx', 'hyperframes', 'transcribe', tmp, '--json'], capture_output=True, text=True)
-    asr = []
-    for line in (out.stdout + out.stderr).splitlines():
-        if line.startswith('{"type":"words"'):
-            asr += json.loads(line)['words']
-    os.remove(tmp)
-    for f in ('transcript.json',):
-        for d_ in (V, os.getcwd()):
-            if os.path.exists(os.path.join(d_, f)): os.remove(os.path.join(d_, f))
-    print('asr words', len(asr), flush=True)
+    # ---- 3. word timings: speech spans from the audio itself, script words laid across them
+    def speech_spans(x):
+        hop = int(0.01 * SR); nfr = len(x) // hop
+        rms = np.sqrt(np.mean(x[:nfr * hop].reshape(nfr, hop) ** 2, axis=1))
+        on = rms > 0.04 * rms.max()
+        spans = []; s = None
+        for i, v in enumerate(on):
+            if v and s is None: s = i
+            if not v and s is not None:
+                spans.append([s * 0.01, i * 0.01]); s = None
+        if s is not None: spans.append([s * 0.01, nfr * 0.01])
+        merged = []
+        for sp in spans:
+            if merged and sp[0] - merged[-1][1] < 0.16: merged[-1][1] = sp[1]
+            else: merged.append(sp)
+        return [m for m in merged if m[1] - m[0] > 0.05]
     words = []  # [text,start,end,scene]
     for i, sc in enumerate(scenes):
-        toks = sc['vo'].split()
-        lo, hi = sc['_vo_start'] - 0.5, sc['_vo_start'] + sc['_vo_dur'] + 0.3
-        aw = [w for w in asr if lo <= (w['start'] + w['end']) / 2 <= hi]
-        for w in aw:
-            w['start'] = max(w['start'], sc['_vo_start']); w['end'] = min(max(w['end'], w['start'] + 0.08), sc['_vo_start'] + sc['_vo_dur'] + 0.05)
-        a_n = [norm_tok(w['text']) for w in aw]
-        s_n = [norm_tok(t) for t in toks]
-        sm = difflib.SequenceMatcher(None, s_n, a_n, autojunk=False)
-        st = [None] * len(toks); en = [None] * len(toks)
-        for blk in sm.get_matching_blocks():
-            for k in range(blk.size):
-                st[blk.a + k] = aw[blk.b + k]['start']; en[blk.a + k] = aw[blk.b + k]['end']
-        t_a, t_b = sc['_vo_start'], sc['_vo_start'] + sc['_vo_dur']
-        if aw: t_a, t_b = aw[0]['start'], aw[-1]['end']
-        # interpolate unmatched words by character weight between anchors
-        idx = [k for k in range(len(toks)) if st[k] is not None]
-        bounds = [(-1, t_a)] + [(k, en[k]) for k in idx] + [(len(toks), t_b)]
-        # fill gaps
-        k = 0
-        pts = [(-1, t_a, t_a)] + [(k, st[k], en[k]) for k in idx] + [(len(toks), t_b, t_b)]
-        for (ka, sa, ea), (kb, sb, eb) in zip(pts[:-1], pts[1:]):
-            gap = list(range(ka + 1, kb))
-            if not gap: continue
-            wts = [len(toks[g]) + 2 for g in gap]; tot = sum(wts); cur = ea if ka >= 0 else sa
-            span = max(0.05, sb - cur)
-            for g, wt in zip(gap, wts):
-                st[g] = cur; cur += span * wt / tot; en[g] = cur
-        for k, t in enumerate(toks):
-            words.append([t, st[k], max(en[k], st[k] + 0.08), i])
+        toks = sc['vo'].split(); x = read_wav(clips[i]); spans = speech_spans(x)
+        v0 = sc['_vo_start']
+        durs = [e - s for s, e in spans]; T = sum(durs)
+        cum = np.concatenate([[0], np.cumsum(durs)])
+        wts = np.array([len(t_) + 2 for t_ in toks], dtype=float)
+        E = np.concatenate([[0], np.cumsum(wts)]) / wts.sum() * T          # edge positions in speech time
+        gaps = [cum[j] for j in range(1, len(spans))]                        # pause positions in speech time
+        anchors = {0: 0.0, len(toks): T}; last = 0
+        for gp in gaps:
+            best, bc = None, 1e9
+            for m in range(last + 1, len(toks)):
+                pen = 0 if re.search(r'[.,;:?!]$', toks[m - 1]) else 0.35 * T / len(toks) * 3
+                c = abs(E[m] - gp) + pen
+                if c < bc: best, bc = m, c
+            if best is not None and best not in anchors and abs(E[best] - gp) < T * 0.25: anchors[best] = gp; last = best
+        ks = sorted(anchors); E2 = E.copy()
+        for a_, b_ in zip(ks[:-1], ks[1:]):
+            for m in range(a_, b_ + 1):
+                E2[m] = anchors[a_] + (E[m] - E[a_]) / max(1e-9, (E[b_] - E[a_])) * (anchors[b_] - anchors[a_])
+        def real(tau, side):
+            for j in range(len(spans)):
+                lo_, hi_ = cum[j], cum[j + 1]
+                if (side == 'start' and lo_ - 1e-9 <= tau < hi_ - 1e-9) or (side == 'end' and lo_ + 1e-9 < tau <= hi_ + 1e-9):
+                    return spans[j][0] + (tau - lo_)
+            return spans[-1][1] if side == 'end' else spans[0][0]
+        for k, t_ in enumerate(toks):
+            words.append([t_, v0 + real(E2[k], 'start'), v0 + real(E2[k + 1], 'end'), i])
+    for w in words:
+        w[2] = max(w[2], w[1] + 0.08)
 
     # ---- 4. caption chunks
     cap = spec['captions']; chunks = []
@@ -177,8 +180,11 @@ def build(specpath, do_render=False):
     for c in clips:
         pass
     env_v = (np.abs(vo[:n]) > 0.01).astype(np.float32)
-    k_ = int(0.25 * SR); env_v = np.convolve(env_v, np.ones(k_) / k_, 'same'); env_v = np.clip(env_v * 3, 0, 1)
-    k_ = int(0.5 * SR); env_v = np.convolve(env_v, np.ones(k_) / k_, 'same')
+    def movavg(x, k):
+        c = np.cumsum(np.concatenate([np.zeros(k // 2 + 1), x, np.zeros(k - k // 2)]))
+        return ((c[k:] - c[:-k]) / k)[:len(x)]
+    env_v = np.clip(movavg(env_v, int(0.25 * SR)) * 3, 0, 1)
+    env_v = movavg(env_v, int(0.5 * SR))
     bed = np.zeros(n); beat = 60 / m['bpm']; bar = beat * 4
     root = m['root']; prog = m['prog']; ch_i = [0, 4, 7, 11]
     for b in range(int(DUR / bar) + 2):

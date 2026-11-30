@@ -47,62 +47,66 @@ spare parts,
 maintenance and onsite support.
 
 13
-00:00:26,300 --> 00:00:28,395
-Streamline your operations with SAP
+00:00:26,300 --> 00:00:28,137
+Streamline your operations with
 
 14
-00:00:28,415 --> 00:00:29,400
-Business One,
+00:00:28,157 --> 00:00:29,400
+SAP Business One,
 
 15
-00:00:29,690 --> 00:00:31,740
-accounting and financial solutions,
+00:00:29,690 --> 00:00:30,993
+accounting and financial
 
 16
-00:00:31,930 --> 00:00:33,980
-and customer relationship solutions.
+00:00:31,013 --> 00:00:32,601
+solutions, and customer
 
 17
+00:00:32,621 --> 00:00:33,980
+relationship solutions.
+
+18
 00:00:38,300 --> 00:00:39,929
 Keep your technology running with
 
-18
+19
 00:00:39,949 --> 00:00:40,870
 IT maintenance,
 
-19
+20
 00:00:41,050 --> 00:00:42,740
 server set-up and security.
 
-20
-00:00:50,290 --> 00:00:52,360
-As an authorised PaperCut reseller,
-
 21
-00:00:52,570 --> 00:00:53,605
-we help you track and
+00:00:50,290 --> 00:00:51,668
+As an authorised PaperCut
 
 22
-00:00:53,625 --> 00:00:54,840
-secure office printing.
+00:00:51,688 --> 00:00:53,410
+reseller, we help you track
 
 23
+00:00:53,430 --> 00:00:54,840
+and secure office printing.
+
+24
 00:00:58,280 --> 00:00:59,610
 One trusted partner,
 
-24
+25
 00:00:59,840 --> 00:01:00,989
 with over 20 years of
 
-25
+26
 00:01:01,009 --> 00:01:02,900
 experience in the copier industry.
 
-26
+27
 00:01:04,280 --> 00:01:05,146
 McLink Asia.
 
-27
+28
 00:01:05,166 --> 00:01:06,330
 Enquire today.
 

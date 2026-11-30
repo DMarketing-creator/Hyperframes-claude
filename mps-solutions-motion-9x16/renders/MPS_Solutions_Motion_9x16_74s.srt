@@ -1,120 +1,136 @@
 1
-00:00:00,290 --> 00:00:02,449
-Running a business in Singapore means
+00:00:00,290 --> 00:00:02,103
+Running a business in Singapore
 
 2
-00:00:02,469 --> 00:00:04,370
-juggling finance, stock,
+00:00:02,123 --> 00:00:03,620
+means juggling finance,
 
 3
-00:00:04,700 --> 00:00:06,260
-invoices, IT and people.
+00:00:03,800 --> 00:00:05,355
+stock, invoices,
 
 4
-00:00:06,280 --> 00:00:08,941
-MPS Solutions helps small and medium
+00:00:05,375 --> 00:00:06,260
+IT and people.
 
 5
-00:00:08,961 --> 00:00:11,645
-businesses use the right technology at
+00:00:06,280 --> 00:00:08,553
+MPS Solutions helps small and
 
 6
-00:00:11,665 --> 00:00:12,330
-the right time.
+00:00:08,573 --> 00:00:10,765
+medium businesses use the right
 
 7
-00:00:12,350 --> 00:00:15,010
-SAP Business One brings your financials,
+00:00:10,785 --> 00:00:12,330
+technology at the right time.
 
 8
-00:00:15,310 --> 00:00:18,331
-purchasing, inventory and sales into
+00:00:12,350 --> 00:00:14,139
+SAP Business One brings your
 
 9
-00:00:18,351 --> 00:00:21,980
-one platform, with real-time information
+00:00:14,159 --> 00:00:16,020
+financials, purchasing,
 
 10
-00:00:22,520 --> 00:00:23,850
-across the business.
+00:00:16,330 --> 00:00:18,860
+inventory and sales into one
 
 11
-00:00:23,870 --> 00:00:26,851
-MPS Solutions is an IMDA pre-approved
+00:00:19,260 --> 00:00:20,988
+platform, with real-time
 
 12
-00:00:26,871 --> 00:00:28,710
-ERP solution provider,
+00:00:21,008 --> 00:00:23,850
+information across the business.
 
 13
-00:00:29,070 --> 00:00:31,598
-and grant support may be available
+00:00:23,870 --> 00:00:25,947
+MPS Solutions is an IMDA
 
 14
-00:00:31,618 --> 00:00:31,918
-for eligible SMEs.
+00:00:25,967 --> 00:00:27,820
+pre-approved ERP solution
 
 15
-00:00:27,330 --> 00:00:30,116
-Simplify e-invoicing with Peppol and send
+00:00:27,840 --> 00:00:30,914
+provider, and grant support may be
 
 16
-00:00:30,136 --> 00:00:32,004
-your invoices through a single,
+00:00:30,934 --> 00:00:31,234
+available for eligible SMEs.
 
 17
-00:00:32,024 --> 00:00:33,460
-streamlined structure.
+00:00:27,330 --> 00:00:29,090
+Simplify e-invoicing with Peppol
 
 18
+00:00:29,110 --> 00:00:31,545
+and send your invoices through a
+
+19
+00:00:31,565 --> 00:00:33,460
+single, streamlined structure.
+
+20
 00:00:36,290 --> 00:00:38,370
 Custom AI agents for HR,
 
-19
+21
 00:00:38,390 --> 00:00:40,840
 sales, marketing and accounts,
 
-20
+22
 00:00:41,040 --> 00:00:42,700
 built around your workflows.
 
-21
+23
 00:00:46,320 --> 00:00:48,620
 From IT support to Google Cloud,
 
-22
+24
 00:00:49,030 --> 00:00:50,477
 we help keep your systems running
 
-23
+25
 00:00:50,497 --> 00:00:52,640
 and your business ready to grow.
 
-24
+26
 00:00:54,320 --> 00:00:56,000
 Sincerity and simplicity.
 
-25
+27
 00:00:56,390 --> 00:00:58,140
 Our own project approach.
 
-26
-00:00:58,360 --> 00:01:01,650
-In-depth knowledge. And strong after-sales support.
+28
+00:00:58,360 --> 00:00:59,590
+In-depth knowledge.
 
-27
+29
+00:00:59,610 --> 00:01:01,650
+And strong after-sales support.
+
+30
 00:01:02,110 --> 00:01:03,960
 No cookie-cutter solutions,
 
-28
+31
 00:01:03,980 --> 00:01:04,300
 only technology tailored to you.
 
-29
-00:01:04,320 --> 00:01:07,603
-Enquire today. Call or email
+32
+00:01:04,320 --> 00:01:05,310
+Enquire today.
 
-30
-00:01:07,623 --> 00:01:12,360
-MPS Solutions, or visit mpssolutions.com.sg.
+33
+00:01:05,830 --> 00:01:09,474
+Call or email MPS Solutions,
+
+34
+00:01:09,494 --> 00:01:12,360
+or visit mpssolutions.com.sg.
 

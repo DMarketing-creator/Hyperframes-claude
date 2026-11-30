@@ -63,16 +63,16 @@ device and needs minimal changes
 to your existing setup.
 
 17
-00:00:32,520 --> 00:00:34,605
-Usage monitoring and regular reports
+00:00:32,520 --> 00:00:34,178
+Usage monitoring and regular
 
 18
-00:00:34,625 --> 00:00:36,086
-help you see where your
+00:00:34,198 --> 00:00:35,829
+reports help you see where
 
 19
-00:00:36,106 --> 00:00:37,210
-printing costs go.
+00:00:35,849 --> 00:00:37,210
+your printing costs go.
 
 20
 00:00:41,360 --> 00:00:42,810
@@ -95,12 +95,12 @@ Our helpdesk can also assist
 remotely.
 
 25
-00:00:52,480 --> 00:00:54,653
-Our five-year maintenance contract service
+00:00:52,480 --> 00:00:54,242
+Our five-year maintenance contract
 
 26
-00:00:54,673 --> 00:00:56,250
-includes free spare parts,
+00:00:54,262 --> 00:00:56,250
+service includes free spare parts,
 
 27
 00:00:56,460 --> 00:00:57,990

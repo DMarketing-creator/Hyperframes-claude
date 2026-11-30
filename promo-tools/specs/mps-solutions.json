@@ -1,0 +1,141 @@
+{
+ "id": "mps-solutions",
+ "dir": "mps-solutions-promo-9x16",
+ "name": "MPS_Solutions_Promo_9x16_74s",
+ "style": "mps",
+ "duration": 74,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "vo_offset": 0.3,
+ "logo": "assets/mps-white.png",
+ "copy_assets": {
+  "mps-white.png": "mps-ai-solutions/assets/mps-white.png"
+ },
+ "music": {
+  "root": 220,
+  "bpm": 70,
+  "prog": [
+   0,
+   5,
+   9,
+   7
+  ],
+  "rms": 0.03,
+  "duck": 0.62
+ },
+ "captions": {
+  "max_words": 6,
+  "min_words": 3,
+  "max_dur": 3.2
+ },
+ "end": {
+  "logo": "assets/mps-white.png",
+  "logo_chip": false,
+  "logo_w": 460,
+  "logo_y": 300,
+  "title": "",
+  "button": "Enquire Today!",
+  "button_style": "yellow",
+  "title_y": 720,
+  "contacts": [
+   "+65 6846 9109",
+   "salesmps@mpssolutions.com.sg",
+   "www.mpssolutions.com.sg"
+  ],
+  "contact_fs": 48
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 6,
+   "vo": "Running a business in Singapore means juggling finance, stock, invoices, IT and people.",
+   "desc": "Business owner at a desk with paperwork and a laptop",
+   "hue": 214
+  },
+  {
+   "t0": 6,
+   "t1": 12,
+   "vo": "MPS Solutions helps small and medium businesses use the right technology at the right time.",
+   "desc": "Singapore SME office, team at work",
+   "hue": 208
+  },
+  {
+   "t0": 12,
+   "t1": 27,
+   "vo": "SAP Business One brings your financials, purchasing, inventory and sales into one platform, with real-time information across the business. MPS Solutions is an IMDA pre-approved ERP solution provider, and grant support may be available for eligible SMEs.",
+   "label": "SAP Business One",
+   "segs": [
+    {
+     "kind": "plate",
+     "desc": "Warehouse staff checking stock",
+     "hue": 210,
+     "dur": 7.5
+    },
+    {
+     "kind": "plate",
+     "desc": "Finance staff at a laptop",
+     "hue": 218
+    }
+   ]
+  },
+  {
+   "t0": 27,
+   "t1": 36,
+   "vo": "Simplify e-invoicing with Peppol and send your invoices through a single, streamlined structure.",
+   "desc": "Staff sending an invoice from a laptop",
+   "label": "Peppol E-Invoicing",
+   "hue": 222
+  },
+  {
+   "t0": 36,
+   "t1": 46,
+   "vo": "Custom AI agents for HR, sales, marketing and accounts, built around your workflows.",
+   "desc": "Team using a laptop with a manager reviewing results",
+   "label": "AI Solutions",
+   "hue": 206
+  },
+  {
+   "t0": 46,
+   "t1": 54,
+   "vo": "From IT support to Google Cloud, we help keep your systems running and your business ready to grow.",
+   "label": "IT Support Services | Google Cloud",
+   "segs": [
+    {
+     "kind": "plate",
+     "desc": "Helpdesk on a call",
+     "hue": 212,
+     "dur": 4
+    },
+    {
+     "kind": "plate",
+     "desc": "Team collaborating",
+     "hue": 204
+    }
+   ]
+  },
+  {
+   "t0": 54,
+   "t1": 64,
+   "vo": "Sincerity and simplicity. Our own project approach. In-depth knowledge. And strong after-sales support. No cookie-cutter solutions, only technology tailored to you.",
+   "segs": [
+    {
+     "kind": "plate",
+     "desc": "Handshake with a client",
+     "hue": 216,
+     "dur": 5
+    },
+    {
+     "kind": "plate",
+     "desc": "Team discussion",
+     "hue": 208
+    }
+   ]
+  },
+  {
+   "t0": 64,
+   "t1": 74,
+   "vo": "Enquire today. Call or email MPS Solutions, or visit mpssolutions.com.sg.",
+   "end": true
+  }
+ ]
+}

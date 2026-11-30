@@ -1,0 +1,146 @@
+{
+ "id": "mclink-asia-rental",
+ "dir": "mclink-asia-rental-9x16",
+ "name": "McLink_Asia_Rental_9x16_68s",
+ "style": "mclinkasia",
+ "duration": 68,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "vo_offset": 0.3,
+ "logo": "assets/logo.png",
+ "copy_assets": {
+  "logo.png": "mclink-ender-9x16/assets/logo@5x.png"
+ },
+ "music": {
+  "root": 208,
+  "bpm": 74,
+  "prog": [
+   0,
+   9,
+   5,
+   7
+  ],
+  "rms": 0.03,
+  "duck": 0.62
+ },
+ "captions": {
+  "max_words": 5,
+  "min_words": 2,
+  "max_dur": 2.6
+ },
+ "end": {
+  "logo": "assets/logo.png",
+  "logo_chip": true,
+  "logo_w": 520,
+  "logo_y": 280,
+  "title": "",
+  "button": "Enquire Today!",
+  "button_style": "yellow",
+  "title_y": 720,
+  "contacts": [
+   "+65 6846 8589",
+   "sales@mclinkgroup.com",
+   "www.mclink.com.sg"
+  ]
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 6,
+   "vo": "Paying a few thousand dollars for a copier every couple of years isn't sustainable for your business.",
+   "desc": "Busy office, a staff member waiting at a copier, a stack of invoices",
+   "headline": "Copier costs shouldn't **drain** your budget.",
+   "hue": 214
+  },
+  {
+   "t0": 6,
+   "t1": 14,
+   "vo": "McLink Asia, a copier industry veteran of over 20 years, offers affordable photocopier rental in Singapore.",
+   "desc": "Technician placing a Ricoh multifunction copier in a bright office",
+   "headline": "Copier rental by **McLink Asia**",
+   "hue": 206
+  },
+  {
+   "t0": 14,
+   "t1": 24,
+   "vo": "Your printing is fixed at one monthly rate for the entire rental, with no capital expense, so yearly costs are easy to plan.",
+   "desc": "Office manager calmly reviewing a plan at a desk (screen out of focus)",
+   "headline": "One **fixed** monthly rate",
+   "footnote": {
+    "text": "Additional charges may apply for plan alterations.",
+    "from": 8.0
+   },
+   "hue": 216
+  },
+  {
+   "t0": 24,
+   "t1": 34,
+   "vo": "Choose Ricoh black-and-white or colour multifunction copiers to copy, print, scan to email, scan to folder and fax.",
+   "desc": "Close-ups of hands at the copier panel, colour pages in the output tray",
+   "headline": "**Ricoh** black-and-white or colour",
+   "hue": 210
+  },
+  {
+   "t0": 34,
+   "t1": 44,
+   "vo": "Need it for three days, three years or even five? You stay in control of your office equipment.",
+   "headline": "Rent for **days** or for years",
+   "segs": [
+    {
+     "kind": "plate",
+     "desc": "A small startup office",
+     "hue": 218,
+     "dur": 3.4
+    },
+    {
+     "kind": "plate",
+     "desc": "A project team",
+     "hue": 208,
+     "dur": 3.3
+    },
+    {
+     "kind": "plate",
+     "desc": "An established office",
+     "hue": 214
+    }
+   ]
+  },
+  {
+   "t0": 44,
+   "t1": 54,
+   "vo": "As your needs change, upgrade to a more advanced model without buying a new machine.",
+   "headline": "**Upgrade** as you grow",
+   "segs": [
+    {
+     "kind": "plate",
+     "desc": "Team growing",
+     "hue": 212,
+     "dur": 5
+    },
+    {
+     "kind": "plate",
+     "desc": "A larger machine being installed",
+     "hue": 204
+    }
+   ]
+  },
+  {
+   "t0": 54,
+   "t1": 60,
+   "vo": "Our technicians can be onsite within two to four hours to resolve equipment breakdowns.",
+   "desc": "Technician at the copier, friendly and calm",
+   "headline": "Support you can **count on**",
+   "footnote": {
+    "text": "Response times may vary by location.",
+    "from": 1.0
+   },
+   "hue": 206
+  },
+  {
+   "t0": 60,
+   "t1": 68,
+   "vo": "McLink Asia. Enquire today.",
+   "end": true
+  }
+ ]
+}

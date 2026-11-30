@@ -1,0 +1,152 @@
+{
+ "id": "mclink-ph-followme",
+ "dir": "mclink-ph-followme-9x16",
+ "name": "McLink_PH_FollowMe_9x16_66s",
+ "style": "mclinkph",
+ "duration": 66,
+ "voice": "af_sky",
+ "speed": 1.0,
+ "vo_offset": 0.35,
+ "logo": null,
+ "copy_assets": {
+  "logo.png": "mclink-ph-ender-9x16/assets/logo@5x.png"
+ },
+ "music": {
+  "root": 175,
+  "bpm": 76,
+  "prog": [
+   0,
+   7,
+   9,
+   5
+  ],
+  "rms": 0.032,
+  "duck": 0.62
+ },
+ "captions": {
+  "max_words": 5,
+  "min_words": 2,
+  "max_dur": 2.7
+ },
+ "end": {
+  "logo": "assets/logo.png",
+  "logo_chip": true,
+  "logo_w": 520,
+  "logo_y": 280,
+  "title": "Ready to try it?",
+  "button": "Enquire Today!",
+  "button_style": "blue",
+  "contacts": [
+   "(02) 8801 4491",
+   "csph@mclinkgroup.com",
+   "www.mclinkphil.com"
+  ]
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 7,
+   "vo": "Ever left a confidential document sitting in the printer tray?",
+   "desc": "A shared printer with forgotten pages in the tray; a staff member glances at someone else's papers",
+   "headline": "Printing shouldn't be this **risky.**",
+   "tag": "Confidential pages left behind",
+   "kw": [
+    "confidential",
+    "printer",
+    "tray?"
+   ],
+   "hue": 210
+  },
+  {
+   "t0": 7,
+   "t1": 14,
+   "vo": "Payslips, contracts, client records. Printing is part of everyday work, and so is protecting what you print.",
+   "desc": "An HR officer walks from her desk to the copier and collects a printout (no readable text)",
+   "tag": "Payslips. Contracts. Client records.",
+   "kw": [
+    "payslips,",
+    "contracts,",
+    "records.",
+    "protecting"
+   ],
+   "hue": 216
+  },
+  {
+   "t0": 14,
+   "t1": 24,
+   "vo": "With FollowMe Print, you control how much paper is wasted, secure your documents and print them where you want them to be.",
+   "desc": "A woman sends a job from her laptop, then collects it at a copier across the floor",
+   "headline": "Meet **FollowMe Print.**",
+   "tag": "Print where you want it to be",
+   "kw": [
+    "FollowMe",
+    "Print,",
+    "secure"
+   ],
+   "hue": 206
+  },
+  {
+   "t0": 24,
+   "t1": 32,
+   "vo": "It works with any output device and needs minimal changes to your existing setup.",
+   "desc": "A staff member prints from a smartphone, then collects the pages at the machine (over-the-shoulder)",
+   "headline": "**Mobile** printing.",
+   "tag": "Works with any output device",
+   "kw": [
+    "any",
+    "output",
+    "device"
+   ],
+   "hue": 220
+  },
+  {
+   "t0": 32,
+   "t1": 41,
+   "vo": "Usage monitoring and regular reports help you see where your printing costs go.",
+   "desc": "An office manager reviews a printing usage report on a laptop (screen blurred) and nods",
+   "headline": "See where costs **go.**",
+   "tag": "Usage monitoring and reports",
+   "kw": [
+    "usage",
+    "monitoring",
+    "reports"
+   ],
+   "hue": 212
+  },
+  {
+   "t0": 41,
+   "t1": 52,
+   "vo": "If a machine breaks down, our team can be onsite within two to four hours. Our helpdesk can also assist remotely.",
+   "desc": "A copier shows a fault; a worker looks worried. A technician arrives, shakes hands with the office manager and repairs the machine",
+   "headline": "Support that **shows up.**",
+   "tag": "Onsite within 2 to 4 hours",
+   "kw": [
+    "onsite",
+    "two",
+    "four",
+    "hours.",
+    "helpdesk"
+   ],
+   "hue": 204
+  },
+  {
+   "t0": 52,
+   "t1": 59,
+   "vo": "Our five-year maintenance contract service includes free spare parts, toners and machine service.",
+   "desc": "The technician closes the panel; the manager smiles and the team goes back to work",
+   "tag": "5-year maintenance contract service",
+   "kw": [
+    "five-year",
+    "maintenance",
+    "free"
+   ],
+   "hue": 215
+  },
+  {
+   "t0": 59,
+   "t1": 66,
+   "vo": "Secure printing. Reliable service. McLink Copy Services Philippines. Enquire today.",
+   "end": true
+  }
+ ]
+}

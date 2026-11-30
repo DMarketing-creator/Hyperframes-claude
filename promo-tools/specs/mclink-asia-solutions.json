@@ -1,0 +1,160 @@
+{
+ "id": "mclink-asia-solutions",
+ "dir": "mclink-asia-solutions-9x16",
+ "name": "McLink_Asia_Solutions_9x16_72s",
+ "style": "mclinkasia",
+ "duration": 72,
+ "voice": "am_adam",
+ "speed": 1.0,
+ "vo_offset": 0.3,
+ "logo": "assets/logo.png",
+ "copy_assets": {
+  "logo.png": "mclink-ender-9x16/assets/logo@5x.png"
+ },
+ "music": {
+  "root": 233,
+  "bpm": 78,
+  "prog": [
+   0,
+   5,
+   7,
+   9
+  ],
+  "rms": 0.03,
+  "duck": 0.62
+ },
+ "captions": {
+  "max_words": 5,
+  "min_words": 2,
+  "max_dur": 2.6
+ },
+ "end": {
+  "logo": "assets/logo.png",
+  "logo_chip": true,
+  "logo_w": 520,
+  "logo_y": 280,
+  "title": "",
+  "button": "Enquire Today!",
+  "button_style": "yellow",
+  "title_y": 720,
+  "contacts": [
+   "+65 6846 8589",
+   "sales@mclinkgroup.com",
+   "www.mclink.com.sg"
+  ]
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 6,
+   "vo": "Running a business shouldn't mean juggling a different supplier for every system.",
+   "desc": "Business owner at a desk surrounded by papers and a laptop",
+   "headline": "One partner. Not **five** vendors.",
+   "hue": 214
+  },
+  {
+   "t0": 6,
+   "t1": 14,
+   "vo": "Incorporated in 2002 as a photocopier service provider, McLink Asia has grown into a solutions provider for copier, ERP and IT.",
+   "headline": "Meet **McLink Asia**",
+   "segs": [
+    {
+     "kind": "plate",
+     "desc": "Singapore industrial-building exterior",
+     "hue": 208,
+     "dur": 3.5
+    },
+    {
+     "kind": "plate",
+     "desc": "The team at work",
+     "hue": 214
+    }
+   ]
+  },
+  {
+   "t0": 14,
+   "t1": 26,
+   "vo": "Rent or buy Ricoh copiers, backed by consumables, spare parts, maintenance and onsite support.",
+   "headline": "Copier **solutions**",
+   "segs": [
+    {
+     "kind": "plate",
+     "desc": "Copier rental in use",
+     "hue": 210,
+     "dur": 4
+    },
+    {
+     "kind": "plate",
+     "desc": "Technician servicing a machine",
+     "hue": 204,
+     "dur": 4
+    },
+    {
+     "kind": "plate",
+     "desc": "Toner and parts on a shelf",
+     "hue": 218
+    }
+   ]
+  },
+  {
+   "t0": 26,
+   "t1": 38,
+   "vo": "Streamline your operations with SAP Business One, accounting and financial solutions, and customer relationship solutions.",
+   "desc": "Finance and sales staff working together at laptops (screens out of focus)",
+   "headline": "**ERP** solutions",
+   "hue": 216
+  },
+  {
+   "t0": 38,
+   "t1": 50,
+   "vo": "Keep your technology running with IT maintenance, server set-up and security.",
+   "headline": "**IT** solutions",
+   "segs": [
+    {
+     "kind": "plate",
+     "desc": "IT technician at a small server rack",
+     "hue": 206,
+     "dur": 6
+    },
+    {
+     "kind": "plate",
+     "desc": "IT technician at a staff PC",
+     "hue": 212
+    }
+   ]
+  },
+  {
+   "t0": 50,
+   "t1": 58,
+   "vo": "As an authorised PaperCut reseller, we help you track and secure office printing.",
+   "desc": "Staff member releasing a print job at the copier with an ID badge",
+   "headline": "Control your **printing**",
+   "hue": 210
+  },
+  {
+   "t0": 58,
+   "t1": 64,
+   "vo": "One trusted partner, with over 20 years of experience in the copier industry.",
+   "headline": "Over **20 years** of experience",
+   "segs": [
+    {
+     "kind": "plate",
+     "desc": "Team smiling",
+     "hue": 214,
+     "dur": 3
+    },
+    {
+     "kind": "plate",
+     "desc": "Handshake with a client",
+     "hue": 208
+    }
+   ]
+  },
+  {
+   "t0": 64,
+   "t1": 72,
+   "vo": "McLink Asia. Enquire today.",
+   "end": true
+  }
+ ]
+}

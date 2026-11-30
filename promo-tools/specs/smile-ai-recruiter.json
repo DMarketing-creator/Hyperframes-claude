@@ -1,0 +1,175 @@
+{
+ "id": "smile-ai-recruiter",
+ "dir": "smile-ai-recruiter-75s-9x16",
+ "name": "SMILE_AI_Recruiter_9x16_75s",
+ "style": "mps",
+ "duration": 75,
+ "voice": "af_nova",
+ "speed": 1.0,
+ "vo_offset": 0.3,
+ "logo": "assets/mps-white.png",
+ "note": "Illustrative visuals",
+ "copy_assets": {
+  "mps-white.png": "mps-ai-solutions/assets/mps-white.png"
+ },
+ "music": {
+  "root": 247,
+  "bpm": 84,
+  "prog": [
+   0,
+   7,
+   5,
+   9
+  ],
+  "rms": 0.03,
+  "duck": 0.62
+ },
+ "captions": {
+  "max_words": 6,
+  "min_words": 3,
+  "max_dur": 3.2
+ },
+ "end": {
+  "logo": "assets/mps-white.png",
+  "logo_chip": false,
+  "logo_w": 420,
+  "logo_y": 240,
+  "title": "Get 25 Free Credits Today!",
+  "title_fs": 84,
+  "title_y": 560,
+  "title_h": 240,
+  "button": "Enquire Today!",
+  "button_style": "yellow",
+  "contacts": [
+   "+65 6846 9109",
+   "salesmps@mpssolutions.com.sg",
+   "www.mpssolutions.com.sg"
+  ],
+  "contact_fs": 48
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 7,
+   "vo": "Hiring shouldn't be this complicated. Time is limited, and managing the process shouldn't take over.",
+   "segs": [
+    {
+     "kind": "still",
+     "src": "smile-stack-final-9x16/assets/shot2.jpg",
+     "desc": "HR executive overwhelmed by CVs, emails and spreadsheets"
+    }
+   ]
+  },
+  {
+   "t0": 7,
+   "t1": 14,
+   "vo": "Meet SMILE, your AI-powered recruitment assistant for screening, interviews and insights.",
+   "label": "SMILE | AI Recruitment Assistant",
+   "segs": [
+    {
+     "kind": "screen",
+     "ui": "dashboard",
+     "zx": 30,
+     "zy": 30,
+     "desc": "Screen recording: SMILE dashboard"
+    }
+   ]
+  },
+  {
+   "t0": 14,
+   "t1": 24,
+   "vo": "Create roles smarter. Set up the job, screening criteria and interview questions with AI assistance.",
+   "label": "AI-Assisted Job Setup",
+   "segs": [
+    {
+     "kind": "screen",
+     "ui": "job",
+     "zx": 40,
+     "zy": 40,
+     "desc": "Screen recording: AI-assisted job setup"
+    }
+   ]
+  },
+  {
+   "t0": 24,
+   "t1": 36,
+   "vo": "Add resumes, and SMILE highlights strengths, relevant experience and gaps for each candidate. AI supports, and HR decides.",
+   "label": "Smarter Resume Screening",
+   "segs": [
+    {
+     "kind": "screen",
+     "ui": "resume",
+     "zx": 70,
+     "zy": 40,
+     "dur": 7.5,
+     "desc": "Screen recording: uploading resumes and match results"
+    },
+    {
+     "kind": "still",
+     "src": "smile-stack-final-9x16/assets/shot1.jpg",
+     "desc": "HR person reviewing results"
+    }
+   ]
+  },
+  {
+   "t0": 36,
+   "t1": 48,
+   "vo": "Candidates can take AI voice interviews or interactive live avatar interviews, designed to engage them.",
+   "label": "AI Voice and Live Avatar Interviews",
+   "segs": [
+    {
+     "kind": "plate",
+     "desc": "Candidate taking a voice interview on a phone",
+     "hue": 214,
+     "dur": 6
+    },
+    {
+     "kind": "plate",
+     "desc": "Candidate in an avatar interview on a laptop",
+     "hue": 206
+    }
+   ]
+  },
+  {
+   "t0": 48,
+   "t1": 58,
+   "vo": "Review interview transcripts, scores and summaries, then shortlist, hold or request a review. Every hiring decision stays in human hands.",
+   "label": "More Insights. Better Decisions.",
+   "segs": [
+    {
+     "kind": "screen",
+     "ui": "insights",
+     "zx": 50,
+     "zy": 70,
+     "desc": "Screen recording: transcript, score and AI summary"
+    }
+   ]
+  },
+  {
+   "t0": 58,
+   "t1": 64,
+   "vo": "One platform for one seamless hiring journey.",
+   "segs": [
+    {
+     "kind": "screen",
+     "ui": "calendar",
+     "zx": 50,
+     "zy": 40,
+     "dur": 3,
+     "desc": "Interview calendar"
+    },
+    {
+     "kind": "plate",
+     "desc": "HR team meeting a candidate",
+     "hue": 210
+    }
+   ]
+  },
+  {
+   "t0": 64,
+   "t1": 75,
+   "vo": "Get 25 free credits today. Enquire now with MPS Solutions.",
+   "end": true
+  }
+ ]
+}

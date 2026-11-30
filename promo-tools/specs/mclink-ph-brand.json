@@ -1,0 +1,152 @@
+{
+ "id": "mclink-ph-brand",
+ "dir": "mclink-ph-brand-9x16",
+ "name": "McLink_PH_Brand_9x16_66s",
+ "style": "mclinkph",
+ "duration": 66,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "vo_offset": 0.35,
+ "logo": null,
+ "copy_assets": {
+  "logo.png": "mclink-ph-ender-9x16/assets/logo@5x.png"
+ },
+ "music": {
+  "root": 196,
+  "bpm": 72,
+  "prog": [
+   0,
+   9,
+   5,
+   7
+  ],
+  "rms": 0.032,
+  "duck": 0.62
+ },
+ "captions": {
+  "max_words": 5,
+  "min_words": 2,
+  "max_dur": 2.7
+ },
+ "end": {
+  "logo": "assets/logo.png",
+  "logo_chip": true,
+  "logo_w": 520,
+  "logo_y": 280,
+  "title": "Ready to get started?",
+  "button": "Enquire Today!",
+  "button_style": "blue",
+  "contacts": [
+   "(02) 8801 4491",
+   "csph@mclinkgroup.com",
+   "www.mclinkphil.com"
+  ]
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 6,
+   "vo": "Every business runs on documents.",
+   "desc": "Ortigas Center towers at early morning, push-in to a modern office lobby",
+   "headline": "Every business runs on **documents.**",
+   "tag": "Keep your office moving",
+   "kw": [
+    "documents"
+   ],
+   "hue": 212
+  },
+  {
+   "t0": 6,
+   "t1": 14,
+   "vo": "Contracts, invoices, reports. When your copier works, your day keeps moving.",
+   "desc": "Filipino office worker feeds papers into a copier; a colleague waits with a folder; close-ups of hands and moving paper",
+   "tag": "Contracts. Invoices. Reports.",
+   "kw": [
+    "contracts",
+    "invoices",
+    "reports",
+    "copier"
+   ],
+   "hue": 205
+  },
+  {
+   "t0": 14,
+   "t1": 23,
+   "vo": "McLink Copy Services Philippines is your one-stop service for all your printing, copying and scanning.",
+   "desc": "Wide shot of a busy, tidy office, copier in the background",
+   "headline": "One-stop for **copy, print, scan.**",
+   "tag": "One-stop service for printing, copying and scanning",
+   "kw": [
+    "McLink",
+    "one-stop",
+    "printing",
+    "copying",
+    "scanning"
+   ],
+   "hue": 218
+  },
+  {
+   "t0": 23,
+   "t1": 33,
+   "vo": "Choose black and white or colour RICOH machines, for rent or for sale, with rates starting from as low as Php 4,000.",
+   "desc": "McLink representative shows a business owner a black-and-white and a colour copier in a bright showroom area",
+   "headline": "**RICOH** machines.",
+   "tag": "For rent and for sale",
+   "kw": [
+    "RICOH",
+    "rent",
+    "sale",
+    "Php",
+    "4,000."
+   ],
+   "hue": 208
+  },
+  {
+   "t0": 33,
+   "t1": 42,
+   "vo": "Print, copy and scan in one machine, built for a heavy workload.",
+   "desc": "Close-up of a touchscreen being used (blurred, no readable text); a colour printout lands in the tray; a scan appears on a laptop",
+   "tag": "Print, copy and scan in one machine",
+   "kw": [
+    "Print,",
+    "copy",
+    "scan"
+   ],
+   "hue": 222
+  },
+  {
+   "t0": 42,
+   "t1": 53,
+   "vo": "And we stay with you after the sale. Our technicians can be onsite within two to four hours, with remote help from our helpdesk.",
+   "desc": "Technician in a plain polo arrives, is greeted by the office manager and checks the copier carefully",
+   "headline": "Support that **shows up.**",
+   "tag": "Onsite within 2 to 4 hours",
+   "kw": [
+    "onsite",
+    "two",
+    "four",
+    "hours,",
+    "helpdesk."
+   ],
+   "hue": 204
+  },
+  {
+   "t0": 53,
+   "t1": 59,
+   "vo": "Less downtime. More done. With almost thirty years of experience behind us.",
+   "desc": "Staff relaxed around the machine, a manager reviewing documents",
+   "tag": "Almost 30 years of experience",
+   "kw": [
+    "thirty",
+    "years"
+   ],
+   "hue": 214
+  },
+  {
+   "t0": 59,
+   "t1": 66,
+   "vo": "McLink Copy Services Philippines. Enquire today.",
+   "end": true
+  }
+ ]
+}

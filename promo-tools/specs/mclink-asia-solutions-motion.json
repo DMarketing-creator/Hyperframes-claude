@@ -1,0 +1,333 @@
+{
+ "id": "mclink-asia-solutions-motion",
+ "dir": "mclink-asia-solutions-motion-9x16",
+ "name": "McLink_Asia_Solutions_Motion_9x16_72s",
+ "motion": true,
+ "duration": 72,
+ "voice": "am_adam",
+ "speed": 1.0,
+ "vo_offset": 0.3,
+ "music": {
+  "root": 233,
+  "bpm": 78,
+  "prog": [
+   0,
+   5,
+   7,
+   9
+  ],
+  "rms": 0.032,
+  "duck": 0.62
+ },
+ "captions": {
+  "max_words": 5,
+  "min_words": 2,
+  "max_dur": 2.7,
+  "max_chars": 34
+ },
+ "reuse_vo_from": "mclink-asia-solutions-9x16",
+ "copy_assets": {
+  "mclink-sg@5x.png": "promo-tools/logos/mclink-sg@5x.png"
+ },
+ "logo": {
+  "src": "assets/mclink-sg@5x.png",
+  "chip": true,
+  "w": 150
+ },
+ "capY": 1500,
+ "end_card": {
+  "logo": {
+   "src": "assets/mclink-sg@5x.png",
+   "chip": true,
+   "w": 520
+  },
+  "title": "One trusted **partner.**",
+  "button": "Enquire Today!",
+  "contacts": [
+   [
+    "phone",
+    "+65 6846 8589"
+   ],
+   [
+    "mail",
+    "sales@mclinkgroup.com"
+   ],
+   [
+    "globe",
+    "www.mclink.com.sg"
+   ]
+  ],
+  "mbs": 0.62,
+  "skyTop": 1480,
+  "skyH": 330,
+  "title_h": 130
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 6,
+   "vo": "Running a business shouldn't mean juggling a different supplier for every system.",
+   "h1": "One partner. Not **five** vendors.",
+   "vis": [
+    {
+     "type": "ring",
+     "icon": "handshake",
+     "dy": 300,
+     "r": 230,
+     "orbit": [
+      "printer",
+      "chart",
+      "server",
+      "lock",
+      "headset"
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 6,
+   "t1": 14,
+   "vo": "Incorporated in 2002 as a photocopier service provider, McLink Asia has grown into a solutions provider for copier, ERP and IT.",
+   "h1": "Meet **McLink Asia**",
+   "sub": "Copier, ERP and IT",
+   "vis": [
+    {
+     "type": "stat",
+     "value": "2002",
+     "fs": 190,
+     "label": "Incorporated as a photocopier service provider",
+     "h": 430
+    },
+    {
+     "type": "chips",
+     "items": [
+      {
+       "x": 80,
+       "y": 560,
+       "t": "Copier",
+       "icon": "printer"
+      },
+      {
+       "x": 370,
+       "y": 560,
+       "t": "ERP",
+       "icon": "chart"
+      },
+      {
+       "x": 600,
+       "y": 560,
+       "t": "IT",
+       "icon": "server"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 14,
+   "t1": 26,
+   "vo": "Rent or buy Ricoh copiers, backed by consumables, spare parts, maintenance and onsite support.",
+   "h1": "Copier **solutions**",
+   "vis": [
+    {
+     "type": "cards",
+     "cols": 2,
+     "h": 190,
+     "items": [
+      {
+       "icon": "printer",
+       "title": "Rent or buy",
+       "lines": [
+        "Ricoh copiers"
+       ]
+      },
+      {
+       "icon": "box",
+       "title": "Consumables",
+       "lines": [
+        "And spare parts"
+       ]
+      },
+      {
+       "icon": "wrench",
+       "title": "Maintenance"
+      },
+      {
+       "icon": "headset",
+       "title": "Onsite support"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 26,
+   "t1": 38,
+   "vo": "Streamline your operations with SAP Business One, accounting and financial solutions, and customer relationship solutions.",
+   "h1": "**ERP** solutions",
+   "vis": [
+    {
+     "type": "cards",
+     "cols": 1,
+     "h": 150,
+     "items": [
+      {
+       "icon": "building",
+       "title": "SAP Business One"
+      },
+      {
+       "icon": "coin",
+       "title": "Accounting and financial"
+      },
+      {
+       "icon": "users",
+       "title": "Customer relationship"
+      }
+     ]
+    },
+    {
+     "type": "chart",
+     "y": 560,
+     "h": 280,
+     "title": "Streamline your operations",
+     "vals": [
+      30,
+      45,
+      40,
+      62,
+      58,
+      80,
+      74,
+      96
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 38,
+   "t1": 50,
+   "vo": "Keep your technology running with IT maintenance, server set-up and security.",
+   "h1": "**IT** solutions",
+   "vis": [
+    {
+     "type": "cards",
+     "cols": 1,
+     "h": 150,
+     "items": [
+      {
+       "icon": "wrench",
+       "title": "IT maintenance"
+      },
+      {
+       "icon": "server",
+       "title": "Server set-up"
+      },
+      {
+       "icon": "shield",
+       "title": "Security"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "items": [
+      {
+       "x": 200,
+       "y": 560,
+       "t": "Keep your technology running",
+       "icon": "check"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 50,
+   "t1": 58,
+   "vo": "As an authorised PaperCut reseller, we help you track and secure office printing.",
+   "h1": "Control your **printing**",
+   "sub": "Authorised PaperCut reseller",
+   "vis": [
+    {
+     "type": "flow",
+     "nodes": [
+      {
+       "x": 190,
+       "y": 90,
+       "icon": "badge",
+       "label": "Badge in",
+       "r": 60
+      },
+      {
+       "x": 540,
+       "y": 300,
+       "icon": "shield",
+       "label": "PaperCut",
+       "r": 86
+      },
+      {
+       "x": 890,
+       "y": 90,
+       "icon": "printer",
+       "label": "Release the job",
+       "r": 60
+      }
+     ],
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "chips",
+     "items": [
+      {
+       "x": 140,
+       "y": 600,
+       "t": "Track and secure office printing",
+       "icon": "lock"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 58,
+   "t1": 64,
+   "vo": "One trusted partner, with over 20 years of experience in the copier industry.",
+   "h1": "Over **20 years** of experience",
+   "vis": [
+    {
+     "type": "stat",
+     "value": "20+",
+     "fs": 220,
+     "label": "years in the copier industry",
+     "h": 470
+    },
+    {
+     "type": "chips",
+     "items": [
+      {
+       "x": 240,
+       "y": 600,
+       "t": "One trusted partner",
+       "icon": "handshake"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 64,
+   "t1": 72,
+   "vo": "McLink Asia. Enquire today.",
+   "end": true
+  }
+ ]
+}

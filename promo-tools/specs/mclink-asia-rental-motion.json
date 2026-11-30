@@ -1,0 +1,321 @@
+{
+ "id": "mclink-asia-rental-motion",
+ "dir": "mclink-asia-rental-motion-9x16",
+ "name": "McLink_Asia_Rental_Motion_9x16_68s",
+ "motion": true,
+ "duration": 68,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "vo_offset": 0.3,
+ "music": {
+  "root": 208,
+  "bpm": 74,
+  "prog": [
+   0,
+   9,
+   5,
+   7
+  ],
+  "rms": 0.032,
+  "duck": 0.62
+ },
+ "captions": {
+  "max_words": 5,
+  "min_words": 2,
+  "max_dur": 2.7,
+  "max_chars": 34
+ },
+ "reuse_vo_from": "mclink-asia-rental-9x16",
+ "copy_assets": {
+  "mclink-sg@5x.png": "promo-tools/logos/mclink-sg@5x.png"
+ },
+ "logo": {
+  "src": "assets/mclink-sg@5x.png",
+  "chip": true,
+  "w": 150
+ },
+ "capY": 1500,
+ "end_card": {
+  "logo": {
+   "src": "assets/mclink-sg@5x.png",
+   "chip": true,
+   "w": 520
+  },
+  "title": "Affordable copier **rental.**",
+  "button": "Enquire Today!",
+  "contacts": [
+   [
+    "phone",
+    "+65 6846 8589"
+   ],
+   [
+    "mail",
+    "sales@mclinkgroup.com"
+   ],
+   [
+    "globe",
+    "www.mclink.com.sg"
+   ]
+  ],
+  "mbs": 0.62,
+  "skyTop": 1480,
+  "skyH": 330,
+  "title_h": 130
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 6,
+   "vo": "Paying a few thousand dollars for a copier every couple of years isn't sustainable for your business.",
+   "h1": "Copier costs shouldn't **drain** your budget.",
+   "vis": [
+    {
+     "type": "chart",
+     "title": "Buying a copier every couple of years",
+     "vals": [
+      95,
+      12,
+      10,
+      95,
+      12,
+      10,
+      95
+     ],
+     "h": 560
+    }
+   ]
+  },
+  {
+   "t0": 6,
+   "t1": 14,
+   "vo": "McLink Asia, a copier industry veteran of over 20 years, offers affordable photocopier rental in Singapore.",
+   "h1": "Copier rental by **McLink Asia**",
+   "sub": "Affordable photocopier rental in Singapore",
+   "vis": [
+    {
+     "type": "copier",
+     "dy": 250
+    },
+    {
+     "type": "chips",
+     "items": [
+      {
+       "x": 120,
+       "y": 590,
+       "t": "Over 20 years in the industry",
+       "icon": "shield"
+      },
+      {
+       "x": 190,
+       "y": 700,
+       "t": "Ricoh copiers",
+       "icon": "printer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 14,
+   "t1": 24,
+   "vo": "Your printing is fixed at one monthly rate for the entire rental, with no capital expense, so yearly costs are easy to plan.",
+   "h1": "One **fixed** monthly rate",
+   "fn": {
+    "text": "Additional charges may apply for plan alterations.",
+    "from": 8.0
+   },
+   "vis": [
+    {
+     "type": "cards",
+     "cols": 1,
+     "h": 150,
+     "items": [
+      {
+       "icon": "coin",
+       "title": "One monthly rate",
+       "lines": [
+        "For the entire rental"
+       ]
+      },
+      {
+       "icon": "shield",
+       "title": "No capital expense"
+      },
+      {
+       "icon": "calendar",
+       "title": "Easy yearly planning"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 24,
+   "t1": 34,
+   "vo": "Choose Ricoh black-and-white or colour multifunction copiers to copy, print, scan to email, scan to folder and fax.",
+   "h1": "**Ricoh** black-and-white or colour",
+   "vis": [
+    {
+     "type": "copier",
+     "dy": 250,
+     "color": true
+    },
+    {
+     "type": "chips",
+     "items": [
+      {
+       "x": 70,
+       "y": 580,
+       "t": "Copy",
+       "icon": "doc"
+      },
+      {
+       "x": 290,
+       "y": 580,
+       "t": "Print",
+       "icon": "printer"
+      },
+      {
+       "x": 520,
+       "y": 580,
+       "t": "Fax",
+       "icon": "phone"
+      },
+      {
+       "x": 70,
+       "y": 690,
+       "t": "Scan to email",
+       "icon": "mail"
+      },
+      {
+       "x": 450,
+       "y": 690,
+       "t": "Scan to folder",
+       "icon": "scan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 34,
+   "t1": 44,
+   "vo": "Need it for three days, three years or even five? You stay in control of your office equipment.",
+   "h1": "Rent for **days** or for years",
+   "vis": [
+    {
+     "type": "list",
+     "sp": 190,
+     "items": [
+      {
+       "icon": "clock",
+       "title": "3 days",
+       "sub": "Short-term"
+      },
+      {
+       "icon": "calendar",
+       "title": "3 years",
+       "sub": "Mid-term"
+      },
+      {
+       "icon": "building",
+       "title": "5 years",
+       "sub": "Long-term"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "items": [
+      {
+       "x": 230,
+       "y": 640,
+       "t": "You stay in control",
+       "icon": "user"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 44,
+   "t1": 54,
+   "vo": "As your needs change, upgrade to a more advanced model without buying a new machine.",
+   "h1": "**Upgrade** as you grow",
+   "vis": [
+    {
+     "type": "flow",
+     "nodes": [
+      {
+       "x": 240,
+       "y": 250,
+       "icon": "printer",
+       "label": "Your copier today",
+       "r": 70
+      },
+      {
+       "x": 840,
+       "y": 250,
+       "icon": "server",
+       "label": "A more advanced model",
+       "r": 96
+      }
+     ],
+     "edges": [
+      [
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "type": "chips",
+     "items": [
+      {
+       "x": 190,
+       "y": 560,
+       "t": "No new machine to buy",
+       "icon": "check"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 54,
+   "t1": 60,
+   "vo": "Our technicians can be onsite within two to four hours to resolve equipment breakdowns.",
+   "h1": "Support you can **count on**",
+   "fn": {
+    "text": "Response times may vary by location.",
+    "from": 1.0
+   },
+   "vis": [
+    {
+     "type": "cards",
+     "cols": 1,
+     "h": 170,
+     "items": [
+      {
+       "icon": "wrench",
+       "title": "Onsite in 2 to 4 hours",
+       "lines": [
+        "To resolve equipment breakdowns"
+       ]
+      },
+      {
+       "icon": "headset",
+       "title": "Friendly, calm technicians"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 60,
+   "t1": 68,
+   "vo": "McLink Asia. Enquire today.",
+   "end": true
+  }
+ ]
+}

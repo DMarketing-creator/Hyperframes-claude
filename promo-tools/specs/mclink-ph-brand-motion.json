@@ -1,0 +1,290 @@
+{
+ "id": "mclink-ph-brand-motion",
+ "dir": "mclink-ph-brand-motion-9x16",
+ "name": "McLink_PH_Brand_Motion_9x16_66s",
+ "motion": true,
+ "duration": 66,
+ "voice": "af_heart",
+ "speed": 1.0,
+ "vo_offset": 0.35,
+ "music": {
+  "root": 196,
+  "bpm": 72,
+  "prog": [
+   0,
+   9,
+   5,
+   7
+  ],
+  "rms": 0.032,
+  "duck": 0.62
+ },
+ "captions": {
+  "max_words": 5,
+  "min_words": 2,
+  "max_dur": 2.7,
+  "max_chars": 34
+ },
+ "reuse_vo_from": "mclink-ph-brand-9x16",
+ "copy_assets": {
+  "mclink-ph@5x.png": "promo-tools/logos/mclink-ph@5x.png"
+ },
+ "logo": {
+  "src": "assets/mclink-ph@5x.png",
+  "chip": true,
+  "w": 150
+ },
+ "end_card": {
+  "logo": {
+   "src": "assets/mclink-ph@5x.png",
+   "chip": true,
+   "w": 520
+  },
+  "title": "Ready to get **started?**",
+  "button": "Enquire Today!",
+  "contacts": [
+   [
+    "phone",
+    "(02) 8801 4491"
+   ],
+   [
+    "mail",
+    "csph@mclinkgroup.com"
+   ],
+   [
+    "globe",
+    "www.mclinkphil.com"
+   ]
+  ],
+  "skyTop": 1480,
+  "skyH": 330,
+  "title_h": 130
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 6,
+   "vo": "Every business runs on documents.",
+   "h1": "Every business runs on **documents.**",
+   "kw": [
+    "documents"
+   ],
+   "vis": [
+    {
+     "type": "ring",
+     "icon": "doc",
+     "sky": true,
+     "skyTop": 1180,
+     "skyH": 330,
+     "dy": 300,
+     "r": 270,
+     "label": "Keep your office moving"
+    }
+   ]
+  },
+  {
+   "t0": 6,
+   "t1": 14,
+   "vo": "Contracts, invoices, reports. When your copier works, your day keeps moving.",
+   "h1": "Contracts. Invoices. **Reports.**",
+   "kw": [
+    "contracts",
+    "invoices",
+    "reports",
+    "copier"
+   ],
+   "vis": [
+    {
+     "type": "pile",
+     "n": 12,
+     "badges": [
+      [
+       "PDF",
+       "#d64545"
+      ],
+      [
+       "@",
+       "#2f7de0"
+      ],
+      [
+       "XLS",
+       "#1f9d55"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 14,
+   "t1": 23,
+   "vo": "McLink Copy Services Philippines is your one-stop service for all your printing, copying and scanning.",
+   "h1": "One-stop for **copy, print, scan.**",
+   "sub": "McLink Copy Services Philippines",
+   "kw": [
+    "McLink",
+    "one-stop",
+    "printing",
+    "copying",
+    "scanning"
+   ],
+   "vis": [
+    {
+     "type": "cards",
+     "cols": 1,
+     "h": 150,
+     "items": [
+      {
+       "icon": "printer",
+       "title": "Print"
+      },
+      {
+       "icon": "doc",
+       "title": "Copy"
+      },
+      {
+       "icon": "scan",
+       "title": "Scan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 23,
+   "t1": 33,
+   "vo": "Choose black and white or colour RICOH machines, for rent or for sale, with rates starting from as low as Php 4,000.",
+   "h1": "**RICOH** machines.",
+   "sub": "Black and white or colour. For rent or for sale.",
+   "kw": [
+    "RICOH",
+    "rent",
+    "sale",
+    "Php",
+    "4,000."
+   ],
+   "vis": [
+    {
+     "type": "copier",
+     "dy": 230,
+     "color": true
+    },
+    {
+     "type": "stat",
+     "y": 540,
+     "h": 270,
+     "fs": 112,
+     "value": "Php 4,000",
+     "label": "Rates starting from as low as"
+    }
+   ]
+  },
+  {
+   "t0": 33,
+   "t1": 42,
+   "vo": "Print, copy and scan in one machine, built for a heavy workload.",
+   "h1": "Print, copy and scan in **one machine.**",
+   "kw": [
+    "Print,",
+    "copy",
+    "scan"
+   ],
+   "vis": [
+    {
+     "type": "copier",
+     "dy": 250,
+     "color": true
+    },
+    {
+     "type": "chips",
+     "items": [
+      {
+       "x": 90,
+       "y": 580,
+       "t": "Print",
+       "icon": "printer"
+      },
+      {
+       "x": 380,
+       "y": 580,
+       "t": "Copy",
+       "icon": "doc"
+      },
+      {
+       "x": 640,
+       "y": 580,
+       "t": "Scan",
+       "icon": "scan"
+      },
+      {
+       "x": 220,
+       "y": 690,
+       "t": "Built for a heavy workload",
+       "icon": "bolt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 42,
+   "t1": 53,
+   "vo": "And we stay with you after the sale. Our technicians can be onsite within two to four hours, with remote help from our helpdesk.",
+   "h1": "Support that **shows up.**",
+   "kw": [
+    "onsite",
+    "two",
+    "four",
+    "hours,",
+    "helpdesk."
+   ],
+   "vis": [
+    {
+     "type": "list",
+     "sp": 200,
+     "items": [
+      {
+       "icon": "handshake",
+       "title": "We stay with you",
+       "sub": "Support after the sale"
+      },
+      {
+       "icon": "wrench",
+       "title": "Onsite in 2 to 4 hours",
+       "sub": "Technicians who show up"
+      },
+      {
+       "icon": "headset",
+       "title": "Helpdesk",
+       "sub": "Remote help when you need it"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 53,
+   "t1": 59,
+   "vo": "Less downtime. More done. With almost thirty years of experience behind us.",
+   "h1": "Less downtime. More **done.**",
+   "kw": [
+    "thirty",
+    "years"
+   ],
+   "vis": [
+    {
+     "type": "stat",
+     "value": "Almost 30",
+     "fs": 150,
+     "label": "years of experience",
+     "h": 440
+    }
+   ]
+  },
+  {
+   "t0": 59,
+   "t1": 66,
+   "vo": "McLink Copy Services Philippines. Enquire today.",
+   "end": true
+  }
+ ]
+}

@@ -65,6 +65,9 @@ def build(specpath, do_render=False):
     for k, v in spec.get('copy_assets', {}).items():
         shutil.copy(os.path.join(ROOT, v), os.path.join(A, k))
     DUR = spec['duration']
+    if spec.get('reuse_vo_from'):
+        for f_ in os.listdir(os.path.join(ROOT, spec['reuse_vo_from'], 'assets', 'vo')):
+            if re.match(r's\d\d\.wav$', f_) and not os.path.exists(os.path.join(V, f_)): shutil.copy(os.path.join(ROOT, spec['reuse_vo_from'], 'assets', 'vo', f_), os.path.join(V, f_))
     scenes = spec['scenes']
 
     # ---- 1. voice-over per scene
@@ -76,7 +79,7 @@ def build(specpath, do_render=False):
         sp = spec.get('speed', 1.0)
         txt = spoken(sc.get('tts', sc['vo']))
         for attempt in range(3):
-            if REUSE and os.path.exists(wavp):
+            if (REUSE or spec.get('reuse_vo_from')) and os.path.exists(wavp):
                 d = len(read_wav(wavp)) / SR; break
             run(['npx', 'hyperframes', 'tts', txt, '-v', spec['voice'], '-s', '%.3f' % sp, '-o', wavp])
             d = len(read_wav(wavp)) / SR
@@ -160,7 +163,9 @@ def build(specpath, do_render=False):
             cur.append(w)
             end_p = re.search(r'[.,;:?!]$', w[0]) is not None
             dur = cur[-1][2] - cur[0][1]
-            if len(cur) >= cap['max_words'] or (end_p and len(cur) >= cap['min_words']) or dur > cap.get('max_dur', 2.9):
+            nchar = len(' '.join(x_[0] for x_ in cur))
+            nxt = len(ws[j + 1][0]) + 1 if j + 1 < len(ws) else 0
+            if len(cur) >= cap['max_words'] or (end_p and len(cur) >= cap['min_words']) or dur > cap.get('max_dur', 2.9) or nchar + nxt > cap.get('max_chars', 34):
                 if j + 1 < len(ws) and len(ws) - j - 1 == 1 and len(cur) < cap['max_words']:
                     continue  # avoid one-word orphan
                 flush(); cur.clear()
@@ -210,6 +215,21 @@ def build(specpath, do_render=False):
     write_wav(os.path.join(A, 'music.wav'), bed)
     run('ffmpeg -v error -y -i %s -c:a libmp3lame -b:a 192k %s' % (os.path.join(A, 'music.wav'), os.path.join(A, 'music.mp3')))
     os.remove(os.path.join(A, 'music.wav'))
+
+    if spec.get('motion'):
+        keep = ('t0', 't1', 'h1', 'sub', 'tag', 'vis', 'kw', 'vy', 'end', 'fn')
+        data = {'dur': DUR, 'scenes': [{k: v for k, v in sc.items() if k in keep} for sc in scenes], 'chunks': chunks,
+                'logo': spec.get('logo'), 'end': spec.get('end_card'), 'capY': spec.get('capY', 1530), 'note': spec.get('note')}
+        tpl = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'motion.html')).read()
+        html = tpl.replace('__TITLE__', spec['name']).replace('__ID__', spec['id']).replace('__DUR__', '%.2f' % DUR).replace('__DATA__', json.dumps(data))
+        open(os.path.join(P, 'index.html'), 'w').write(html)
+        open(os.path.join(P, 'FOOTAGE_NEEDED.md'), 'w').write('# %s\n\nDesigned (illustrative) motion-graphic version: no live footage is used or needed.\n' % spec['name'])
+        print('built', P, flush=True)
+        if do_render:
+            out = os.path.join('renders', spec['name'] + '.mp4')
+            subprocess.run(['npx', 'hyperframes', 'render', '--fps', '30', '--quality', 'high', '--output', out], cwd=P, check=True)
+            run('ffmpeg -v error -y -i %s -vf scale=720:-2 -c:v libx264 -crf 24 -c:a aac -b:a 128k %s' % (os.path.join(P, out), os.path.join(P, out.replace('.mp4', '_share.mp4'))))
+        return
 
     # ---- 6. segments / footage detection
     segs = []; needed = []

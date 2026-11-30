@@ -1,0 +1,341 @@
+{
+ "id": "smile-ai-recruiter-motion",
+ "dir": "smile-ai-recruiter-motion-9x16",
+ "name": "SMILE_AI_Recruiter_Motion_9x16_75s",
+ "motion": true,
+ "duration": 75,
+ "voice": "af_nova",
+ "speed": 1.0,
+ "vo_offset": 0.3,
+ "music": {
+  "root": 247,
+  "bpm": 84,
+  "prog": [
+   0,
+   7,
+   5,
+   9
+  ],
+  "rms": 0.032,
+  "duck": 0.62
+ },
+ "captions": {
+  "max_words": 6,
+  "min_words": 2,
+  "max_dur": 3.0,
+  "max_chars": 34
+ },
+ "reuse_vo_from": "smile-ai-recruiter-75s-9x16",
+ "copy_assets": {
+  "smile-mark.png": "promo-tools/logos/smile-mark.png",
+  "s1-hr.jpg": "promo-tools/logos/s1-hr.jpg",
+  "s3-jd.jpg": "promo-tools/logos/s3-jd.jpg",
+  "s5-interview.jpg": "promo-tools/logos/s5-interview.jpg",
+  "team.jpg": "promo-tools/logos/team.jpg",
+  "pA.jpg": "promo-tools/logos/pA.jpg",
+  "pB.jpg": "promo-tools/logos/pB.jpg",
+  "pC.jpg": "promo-tools/logos/pC.jpg"
+ },
+ "logo": {
+  "kind": "smile",
+  "src": "assets/smile-mark.png"
+ },
+ "note": "Illustrative visuals",
+ "end_card": {
+  "logo": {
+   "kind": "smile",
+   "src": "assets/smile-mark.png"
+  },
+  "title": "Get 25 Free **Credits Today!**",
+  "button": "Enquire Today!",
+  "contacts": [
+   [
+    "phone",
+    "+65 6846 9109"
+   ],
+   [
+    "mail",
+    "salesmps@mpssolutions.com.sg"
+   ],
+   [
+    "globe",
+    "www.mpssolutions.com.sg"
+   ]
+  ],
+  "skyTop": 1500,
+  "skyH": 320,
+  "mbs": 0.62,
+  "title_h": 210,
+  "title_fs": 78
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 7,
+   "vo": "Hiring shouldn't be this complicated. Time is limited, and managing the process shouldn't take over.",
+   "h1": "Hiring shouldn't be this **complicated.**",
+   "vis": [
+    {
+     "type": "image",
+     "src": "assets/s1-hr.jpg",
+     "w": 980,
+     "h": 560,
+     "pos": "50% 40%"
+    },
+    {
+     "type": "chips",
+     "items": [
+      {
+       "x": 70,
+       "y": 640,
+       "t": "CVs",
+       "icon": "doc"
+      },
+      {
+       "x": 310,
+       "y": 640,
+       "t": "Emails",
+       "icon": "mail"
+      },
+      {
+       "x": 590,
+       "y": 640,
+       "t": "Spreadsheets",
+       "icon": "chart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 7,
+   "t1": 14,
+   "vo": "Meet SMILE, your AI-powered recruitment assistant for screening, interviews and insights.",
+   "h1": "Meet **Smile.**",
+   "sub": "Your AI-powered recruitment assistant",
+   "tag": "SMILE | AI Recruitment Assistant",
+   "kw": [
+    "SMILE"
+   ],
+   "vis": [
+    {
+     "type": "ui",
+     "kind": "dashboard",
+     "sc": 0.8,
+     "dy": 20
+    },
+    {
+     "type": "mascot",
+     "x": 20,
+     "y": 640,
+     "w": 210
+    }
+   ]
+  },
+  {
+   "t0": 14,
+   "t1": 24,
+   "vo": "Create roles smarter. Set up the job, screening criteria and interview questions with AI assistance.",
+   "h1": "Create Roles **Smarter.**",
+   "sub": "AI-Assisted Job Setup",
+   "vis": [
+    {
+     "type": "image",
+     "src": "assets/s3-jd.jpg",
+     "w": 980,
+     "h": 540,
+     "pos": "50% 40%"
+    },
+    {
+     "type": "chips",
+     "items": [
+      {
+       "x": 70,
+       "y": 620,
+       "t": "Screening criteria",
+       "icon": "check"
+      },
+      {
+       "x": 480,
+       "y": 620,
+       "t": "Interview questions",
+       "icon": "check"
+      },
+      {
+       "x": 250,
+       "y": 730,
+       "t": "With AI assistance",
+       "icon": "spark"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 24,
+   "t1": 36,
+   "vo": "Add resumes, and SMILE highlights strengths, relevant experience and gaps for each candidate. AI supports, and HR decides.",
+   "h1": "Smarter Resume **Screening.**",
+   "sub": "Clearer Candidate Insights",
+   "vis": [
+    {
+     "type": "cand",
+     "items": [
+      {
+       "img": "assets/pA.jpg",
+       "name": "Alexa Chen",
+       "tags": [
+        [
+         "Strong skill match",
+         0
+        ],
+        [
+         "Relevant experience",
+         0
+        ]
+       ],
+       "score": 87
+      },
+      {
+       "img": "assets/pB.jpg",
+       "name": "Daniel Park",
+       "tags": [
+        [
+         "Good skill alignment",
+         0
+        ],
+        [
+         "Gap: leadership",
+         1
+        ]
+       ],
+       "score": 34
+      },
+      {
+       "img": "assets/pC.jpg",
+       "name": "Maya Tan",
+       "tags": [
+        [
+         "Portal skill match",
+         0
+        ],
+        [
+         "Gap: certifications",
+         1
+        ]
+       ],
+       "score": 74
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 36,
+   "t1": 48,
+   "vo": "Candidates can take AI voice interviews or interactive live avatar interviews, designed to engage them.",
+   "h1": "AI Voice **Interviews.**",
+   "sub": "And interactive live avatar interviews",
+   "vis": [
+    {
+     "type": "image",
+     "src": "assets/s5-interview.jpg",
+     "w": 1000,
+     "h": 560,
+     "pos": "50% 50%"
+    },
+    {
+     "type": "wave",
+     "y": 600,
+     "h": 190,
+     "label": "Candidates answer by voice"
+    },
+    {
+     "type": "chips",
+     "items": [
+      {
+       "x": 90,
+       "y": 820,
+       "t": "Voice interviews",
+       "icon": "mic"
+      },
+      {
+       "x": 520,
+       "y": 820,
+       "t": "Live avatar",
+       "icon": "user"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 48,
+   "t1": 58,
+   "vo": "Review interview transcripts, scores and summaries, then shortlist, hold or request a review. Every hiring decision stays in human hands.",
+   "h1": "More Insights. Better **Decisions.**",
+   "vis": [
+    {
+     "type": "ui",
+     "kind": "insights",
+     "sc": 0.76
+    },
+    {
+     "type": "chips",
+     "items": [
+      {
+       "x": 160,
+       "y": 850,
+       "t": "Every decision stays in human hands",
+       "icon": "shield"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 58,
+   "t1": 64,
+   "vo": "One platform for one seamless hiring journey.",
+   "h1": "One Platform. **One Seamless** Hiring Journey.",
+   "vis": [
+    {
+     "type": "image",
+     "src": "assets/team.jpg",
+     "w": 980,
+     "h": 520,
+     "pos": "50% 30%"
+    },
+    {
+     "type": "chips",
+     "items": [
+      {
+       "x": 70,
+       "y": 600,
+       "t": "Calendar",
+       "icon": "calendar"
+      },
+      {
+       "x": 370,
+       "y": 600,
+       "t": "Candidates",
+       "icon": "users"
+      },
+      {
+       "x": 710,
+       "y": 600,
+       "t": "HR team",
+       "icon": "user"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 64,
+   "t1": 75,
+   "vo": "Get 25 free credits today. Enquire now with MPS Solutions.",
+   "end": true
+  }
+ ]
+}

@@ -1,0 +1,342 @@
+{
+ "id": "mps-solutions-motion",
+ "dir": "mps-solutions-motion-9x16",
+ "name": "MPS_Solutions_Motion_9x16_74s",
+ "motion": true,
+ "duration": 74,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "vo_offset": 0.3,
+ "music": {
+  "root": 220,
+  "bpm": 70,
+  "prog": [
+   0,
+   5,
+   9,
+   7
+  ],
+  "rms": 0.032,
+  "duck": 0.62
+ },
+ "captions": {
+  "max_words": 6,
+  "min_words": 2,
+  "max_dur": 3.0,
+  "max_chars": 34
+ },
+ "reuse_vo_from": "mps-solutions-promo-9x16",
+ "copy_assets": {
+  "mps-white@5x.png": "promo-tools/logos/mps-white@5x.png"
+ },
+ "logo": {
+  "src": "assets/mps-white@5x.png",
+  "chip": false,
+  "w": 190
+ },
+ "note": "Illustrative visuals",
+ "end_card": {
+  "logo": {
+   "src": "assets/mps-white@5x.png",
+   "chip": false,
+   "w": 440
+  },
+  "title": "Your technology partner for **SMEs.**",
+  "button": "Enquire Today!",
+  "contacts": [
+   [
+    "phone",
+    "+65 6846 9109"
+   ],
+   [
+    "mail",
+    "salesmps@mpssolutions.com.sg"
+   ],
+   [
+    "globe",
+    "www.mpssolutions.com.sg"
+   ]
+  ],
+  "mbs": 0.62,
+  "skyTop": 1480,
+  "skyH": 330,
+  "title_h": 250,
+  "title_fs": 74
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 6,
+   "vo": "Running a business in Singapore means juggling finance, stock, invoices, IT and people.",
+   "h1": "Running a business means **juggling.**",
+   "sub": "Finance, stock, invoices, IT and people",
+   "vis": [
+    {
+     "type": "ring",
+     "icon": "building",
+     "dy": 300,
+     "r": 230,
+     "orbit": [
+      "coin",
+      "box",
+      "doc",
+      "server",
+      "users"
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 6,
+   "t1": 12,
+   "vo": "MPS Solutions helps small and medium businesses use the right technology at the right time.",
+   "h1": "Meet **MPS Solutions.**",
+   "sub": "The right technology at the right time",
+   "vis": [
+    {
+     "type": "ring",
+     "icon": "cpu",
+     "sky": true,
+     "mbs": 0.62,
+     "skyTop": 1190,
+     "skyH": 340,
+     "dy": 300,
+     "r": 250
+    }
+   ]
+  },
+  {
+   "t0": 12,
+   "t1": 27,
+   "vo": "SAP Business One brings your financials, purchasing, inventory and sales into one platform, with real-time information across the business. MPS Solutions is an IMDA pre-approved ERP solution provider, and grant support may be available for eligible SMEs.",
+   "h1": "**SAP** Business One",
+   "sub": "One platform. Real-time information.",
+   "tag": "ERP",
+   "vis": [
+    {
+     "type": "cards",
+     "cols": 2,
+     "h": 190,
+     "items": [
+      {
+       "icon": "coin",
+       "title": "Financials"
+      },
+      {
+       "icon": "cart",
+       "title": "Purchasing"
+      },
+      {
+       "icon": "box",
+       "title": "Inventory"
+      },
+      {
+       "icon": "trend",
+       "title": "Sales"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "items": [
+      {
+       "x": 60,
+       "y": 480,
+       "t": "IMDA pre-approved ERP solution provider",
+       "icon": "shield"
+      },
+      {
+       "x": 60,
+       "y": 590,
+       "t": "Grant support may be available for eligible SMEs",
+       "icon": "coin"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 27,
+   "t1": 36,
+   "vo": "Simplify e-invoicing with Peppol and send your invoices through a single, streamlined structure.",
+   "h1": "**Peppol** E-Invoicing",
+   "sub": "A single, streamlined structure",
+   "tag": "E-invoicing",
+   "vis": [
+    {
+     "type": "flow",
+     "nodes": [
+      {
+       "x": 190,
+       "y": 90,
+       "icon": "building",
+       "label": "Sender",
+       "r": 60
+      },
+      {
+       "x": 540,
+       "y": 300,
+       "icon": "globe",
+       "label": "Peppol",
+       "r": 88
+      },
+      {
+       "x": 890,
+       "y": 90,
+       "icon": "building",
+       "label": "Receiver",
+       "r": 60
+      }
+     ],
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "chips",
+     "items": [
+      {
+       "x": 150,
+       "y": 600,
+       "t": "Send invoices in one structure",
+       "icon": "doc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 36,
+   "t1": 46,
+   "vo": "Custom AI agents for HR, sales, marketing and accounts, built around your workflows.",
+   "h1": "**AI** Solutions",
+   "sub": "Custom AI agents built around your workflows",
+   "tag": "AI agents",
+   "vis": [
+    {
+     "type": "cards",
+     "cols": 2,
+     "h": 240,
+     "items": [
+      {
+       "icon": "users",
+       "title": "HR",
+       "lines": [
+        "AI agent"
+       ]
+      },
+      {
+       "icon": "trend",
+       "title": "Sales",
+       "lines": [
+        "AI agent"
+       ]
+      },
+      {
+       "icon": "target",
+       "title": "Marketing",
+       "lines": [
+        "AI agent"
+       ]
+      },
+      {
+       "icon": "coin",
+       "title": "Accounts",
+       "lines": [
+        "AI agent"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "items": [
+      {
+       "x": 190,
+       "y": 580,
+       "t": "Built around your workflows",
+       "icon": "gear"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 46,
+   "t1": 54,
+   "vo": "From IT support to Google Cloud, we help keep your systems running and your business ready to grow.",
+   "h1": "IT Support & **Google Cloud**",
+   "sub": "Systems running. Ready to grow.",
+   "tag": "IT services",
+   "vis": [
+    {
+     "type": "cards",
+     "cols": 2,
+     "h": 240,
+     "items": [
+      {
+       "icon": "headset",
+       "title": "IT support"
+      },
+      {
+       "icon": "cloud",
+       "title": "Google Cloud"
+      },
+      {
+       "icon": "server",
+       "title": "Systems running"
+      },
+      {
+       "icon": "trend",
+       "title": "Ready to grow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 54,
+   "t1": 64,
+   "vo": "Sincerity and simplicity. Our own project approach. In-depth knowledge. And strong after-sales support. No cookie-cutter solutions, only technology tailored to you.",
+   "h1": "Technology **tailored to you.**",
+   "sub": "No cookie-cutter solutions",
+   "vis": [
+    {
+     "type": "list",
+     "sp": 190,
+     "items": [
+      {
+       "icon": "handshake",
+       "title": "Sincerity and simplicity"
+      },
+      {
+       "icon": "target",
+       "title": "Our own project approach"
+      },
+      {
+       "icon": "eye",
+       "title": "In-depth knowledge"
+      },
+      {
+       "icon": "headset",
+       "title": "Strong after-sales support"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 64,
+   "t1": 74,
+   "vo": "Enquire today. Call or email MPS Solutions, or visit mpssolutions.com.sg.",
+   "end": true
+  }
+ ]
+}

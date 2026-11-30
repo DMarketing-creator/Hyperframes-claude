@@ -1,0 +1,365 @@
+{
+ "id": "mclink-ph-followme-motion",
+ "dir": "mclink-ph-followme-motion-9x16",
+ "name": "McLink_PH_FollowMe_Motion_9x16_66s",
+ "motion": true,
+ "duration": 66,
+ "voice": "af_sky",
+ "speed": 1.0,
+ "vo_offset": 0.35,
+ "music": {
+  "root": 175,
+  "bpm": 76,
+  "prog": [
+   0,
+   7,
+   9,
+   5
+  ],
+  "rms": 0.032,
+  "duck": 0.62
+ },
+ "captions": {
+  "max_words": 5,
+  "min_words": 2,
+  "max_dur": 2.7,
+  "max_chars": 34
+ },
+ "reuse_vo_from": "mclink-ph-followme-9x16",
+ "copy_assets": {
+  "mclink-ph@5x.png": "promo-tools/logos/mclink-ph@5x.png"
+ },
+ "logo": {
+  "src": "assets/mclink-ph@5x.png",
+  "chip": true,
+  "w": 150
+ },
+ "end_card": {
+  "logo": {
+   "src": "assets/mclink-ph@5x.png",
+   "chip": true,
+   "w": 520
+  },
+  "title": "Ready to try **it?**",
+  "button": "Enquire Today!",
+  "contacts": [
+   [
+    "phone",
+    "(02) 8801 4491"
+   ],
+   [
+    "mail",
+    "csph@mclinkgroup.com"
+   ],
+   [
+    "globe",
+    "www.mclinkphil.com"
+   ]
+  ],
+  "skyTop": 1480,
+  "skyH": 330,
+  "title_h": 130
+ },
+ "scenes": [
+  {
+   "t0": 0,
+   "t1": 7,
+   "vo": "Ever left a confidential document sitting in the printer tray?",
+   "h1": "Printing shouldn't be this **risky.**",
+   "kw": [
+    "confidential",
+    "printer",
+    "tray?"
+   ],
+   "vis": [
+    {
+     "type": "copier",
+     "dy": 270,
+     "color": true
+    },
+    {
+     "type": "chips",
+     "items": [
+      {
+       "x": 150,
+       "y": 600,
+       "t": "Confidential pages left behind",
+       "icon": "alert"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 7,
+   "t1": 14,
+   "vo": "Payslips, contracts, client records. Printing is part of everyday work, and so is protecting what you print.",
+   "h1": "Payslips. Contracts. **Client records.**",
+   "kw": [
+    "payslips,",
+    "contracts,",
+    "records.",
+    "protecting"
+   ],
+   "vis": [
+    {
+     "type": "cards",
+     "cols": 1,
+     "h": 140,
+     "items": [
+      {
+       "icon": "money",
+       "title": "Payslips"
+      },
+      {
+       "icon": "doc",
+       "title": "Contracts"
+      },
+      {
+       "icon": "users",
+       "title": "Client records"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "items": [
+      {
+       "x": 190,
+       "y": 560,
+       "t": "Protect what you print",
+       "icon": "lock"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 14,
+   "t1": 24,
+   "vo": "With FollowMe Print, you control how much paper is wasted, secure your documents and print them where you want them to be.",
+   "h1": "Meet **FollowMe Print.**",
+   "sub": "Print where you want it to be",
+   "kw": [
+    "FollowMe",
+    "Print,",
+    "secure"
+   ],
+   "vis": [
+    {
+     "type": "flow",
+     "nodes": [
+      {
+       "x": 190,
+       "y": 90,
+       "icon": "doc",
+       "label": "Send a job",
+       "r": 60
+      },
+      {
+       "x": 540,
+       "y": 300,
+       "icon": "lock",
+       "label": "FollowMe Print",
+       "r": 86
+      },
+      {
+       "x": 890,
+       "y": 90,
+       "icon": "printer",
+       "label": "Collect it anywhere",
+       "r": 60
+      }
+     ],
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "chips",
+     "items": [
+      {
+       "x": 90,
+       "y": 560,
+       "t": "Control paper waste",
+       "icon": "trend"
+      },
+      {
+       "x": 90,
+       "y": 660,
+       "t": "Secure your documents",
+       "icon": "lock"
+      },
+      {
+       "x": 90,
+       "y": 760,
+       "t": "Print where you want to",
+       "icon": "printer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 24,
+   "t1": 32,
+   "vo": "It works with any output device and needs minimal changes to your existing setup.",
+   "h1": "**Mobile** printing.",
+   "sub": "Works with any output device",
+   "kw": [
+    "any",
+    "output",
+    "device"
+   ],
+   "vis": [
+    {
+     "type": "flow",
+     "nodes": [
+      {
+       "x": 190,
+       "y": 120,
+       "icon": "mobile",
+       "label": "Print from your phone",
+       "r": 64
+      },
+      {
+       "x": 540,
+       "y": 330,
+       "icon": "globe",
+       "label": "Any output device",
+       "r": 80
+      },
+      {
+       "x": 890,
+       "y": 120,
+       "icon": "printer",
+       "label": "Collect the pages",
+       "r": 64
+      }
+     ],
+     "edges": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "chips",
+     "items": [
+      {
+       "x": 110,
+       "y": 640,
+       "t": "Minimal changes to your setup",
+       "icon": "sliders"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 32,
+   "t1": 41,
+   "vo": "Usage monitoring and regular reports help you see where your printing costs go.",
+   "h1": "See where costs **go.**",
+   "sub": "Usage monitoring and reports",
+   "kw": [
+    "usage",
+    "monitoring",
+    "reports"
+   ],
+   "vis": [
+    {
+     "type": "ui",
+     "kind": "usage",
+     "sc": 0.84
+    }
+   ]
+  },
+  {
+   "t0": 41,
+   "t1": 52,
+   "vo": "If a machine breaks down, our team can be onsite within two to four hours. Our helpdesk can also assist remotely.",
+   "h1": "Support that **shows up.**",
+   "kw": [
+    "onsite",
+    "two",
+    "four",
+    "hours.",
+    "helpdesk"
+   ],
+   "vis": [
+    {
+     "type": "list",
+     "sp": 200,
+     "items": [
+      {
+       "icon": "alert",
+       "title": "Machine breakdown",
+       "sub": "Our team responds"
+      },
+      {
+       "icon": "wrench",
+       "title": "Onsite in 2 to 4 hours",
+       "sub": "Technicians on the ground"
+      },
+      {
+       "icon": "headset",
+       "title": "Helpdesk",
+       "sub": "Remote assistance too"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 52,
+   "t1": 59,
+   "vo": "Our five-year maintenance contract service includes free spare parts, toners and machine service.",
+   "h1": "5-year maintenance **contract service.**",
+   "kw": [
+    "five-year",
+    "maintenance",
+    "free"
+   ],
+   "vis": [
+    {
+     "type": "cards",
+     "cols": 1,
+     "h": 150,
+     "items": [
+      {
+       "icon": "gear",
+       "title": "Free spare parts"
+      },
+      {
+       "icon": "printer",
+       "title": "Free toners"
+      },
+      {
+       "icon": "wrench",
+       "title": "Machine service"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t0": 59,
+   "t1": 66,
+   "vo": "Secure printing. Reliable service. McLink Copy Services Philippines. Enquire today.",
+   "end": true
+  }
+ ]
+}

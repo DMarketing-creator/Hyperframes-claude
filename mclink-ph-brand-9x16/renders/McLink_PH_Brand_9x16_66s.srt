@@ -1,9 +1,9 @@
 1
-00:00:00,730 --> 00:00:03,125
+00:00:00,310 --> 00:00:02,682
 Every business runs on documents.
 
 2
-00:00:07,349 --> 00:00:07,649
+00:00:06,310 --> 00:00:07,329
 Contracts, invoices,
 
 3
@@ -11,11 +11,11 @@ Contracts, invoices,
 reports. When your copier
 
 4
-00:00:10,662 --> 00:00:11,827
+00:00:10,662 --> 00:00:10,939
 works, your day keeps moving.
 
 5
-00:00:14,380 --> 00:00:16,596
+00:00:14,310 --> 00:00:16,596
 McLink Copy Services Philippines is
 
 6
@@ -27,7 +27,7 @@ your one-stop service for all
 your printing,
 
 8
-00:00:19,271 --> 00:00:23,340
+00:00:19,271 --> 00:00:20,808
 copying and scanning.
 
 9
@@ -51,15 +51,15 @@ with rates starting from as
 low as Php 4,000.
 
 14
-00:00:33,213 --> 00:00:35,734
+00:00:33,310 --> 00:00:35,734
 Print, copy and scan in
 
 15
-00:00:35,754 --> 00:00:37,884
+00:00:35,754 --> 00:00:37,052
 one machine,
 
 16
-00:00:37,904 --> 00:00:38,177
+00:00:37,072 --> 00:00:37,345
 built for a heavy workload.
 
 17
@@ -75,15 +75,15 @@ after the sale.
 Our technicians can be onsite
 
 20
-00:00:47,699 --> 00:00:49,662
+00:00:47,699 --> 00:00:49,529
 within two to four hours,
 
 21
-00:00:49,682 --> 00:00:50,192
+00:00:49,549 --> 00:00:49,849
 with remote help from our
 
 22
-00:00:50,212 --> 00:00:50,452
+00:00:49,586 --> 00:00:49,826
 helpdesk.
 
 23
@@ -99,11 +99,11 @@ More done.
 With almost thirty years of
 
 26
-00:00:57,500 --> 00:00:58,771
+00:00:57,500 --> 00:00:58,239
 experience behind us.
 
 27
-00:00:59,400 --> 00:01:01,663
+00:00:59,310 --> 00:01:01,663
 McLink Copy Services Philippines.
 
 28

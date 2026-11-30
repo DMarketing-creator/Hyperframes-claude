@@ -14,6 +14,7 @@ import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SR = 48000
+REUSE = '--reuse' in sys.argv
 PRON = [(r'\bSAP\b', 'S A P'), (r'\bIMDA\b', 'I M D A'), (r'\bERP\b', 'E R P'), (r'\bHR\b', 'H R'),
         (r'\bAI\b', 'A I'), (r'\bIT\b', 'I T'), (r'\bRICOH\b', 'Ricoh'), (r'\bSMILE\b', 'Smile'),
         (r'McLink', 'Mac Link'), (r'FollowMe', 'Follow Me'), (r'\bCVs\b', 'C Vs'), (r'\bSMEs?\b', 'S M Es'),
@@ -75,6 +76,8 @@ def build(specpath, do_render=False):
         sp = spec.get('speed', 1.0)
         txt = spoken(sc.get('tts', sc['vo']))
         for attempt in range(3):
+            if REUSE and os.path.exists(wavp):
+                d = len(read_wav(wavp)) / SR; break
             run(['npx', 'hyperframes', 'tts', txt, '-v', spec['voice'], '-s', '%.3f' % sp, '-o', wavp])
             d = len(read_wav(wavp)) / SR
             if d <= win or sp >= 1.28: break
@@ -113,8 +116,10 @@ def build(specpath, do_render=False):
     words = []  # [text,start,end,scene]
     for i, sc in enumerate(scenes):
         toks = sc['vo'].split()
-        lo, hi = sc['_vo_start'] - 0.15, sc['_vo_start'] + sc['_vo_dur'] + 0.3
-        aw = [w for w in asr if lo <= w['start'] <= hi]
+        lo, hi = sc['_vo_start'] - 0.5, sc['_vo_start'] + sc['_vo_dur'] + 0.3
+        aw = [w for w in asr if lo <= (w['start'] + w['end']) / 2 <= hi]
+        for w in aw:
+            w['start'] = max(w['start'], sc['_vo_start']); w['end'] = min(max(w['end'], w['start'] + 0.08), sc['_vo_start'] + sc['_vo_dur'] + 0.05)
         a_n = [norm_tok(w['text']) for w in aw]
         s_n = [norm_tok(t) for t in toks]
         sm = difflib.SequenceMatcher(None, s_n, a_n, autojunk=False)
@@ -123,7 +128,7 @@ def build(specpath, do_render=False):
             for k in range(blk.size):
                 st[blk.a + k] = aw[blk.b + k]['start']; en[blk.a + k] = aw[blk.b + k]['end']
         t_a, t_b = sc['_vo_start'], sc['_vo_start'] + sc['_vo_dur']
-        if aw: t_a, t_b = min(t_a, aw[0]['start']) if False else aw[0]['start'], aw[-1]['end']
+        if aw: t_a, t_b = aw[0]['start'], aw[-1]['end']
         # interpolate unmatched words by character weight between anchors
         idx = [k for k in range(len(toks)) if st[k] is not None]
         bounds = [(-1, t_a)] + [(k, en[k]) for k in idx] + [(len(toks), t_b)]

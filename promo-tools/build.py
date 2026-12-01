@@ -47,6 +47,29 @@ def write_wav(p, x, sr=SR):
     w.writeframes((np.clip(x, -1, 1) * 32767).astype('<i2').tobytes()); w.close()
 
 
+def tighten(x, max_gap=0.2, thresh=0.012):
+    """shorten silent gaps longer than ~0.28 s down to max_gap (crisper delivery, no pitch change)"""
+    hop = int(0.01 * SR); n = len(x) // hop
+    if n < 4: return x
+    rms = np.sqrt(np.mean(x[:n * hop].reshape(n, hop) ** 2, axis=1)); sil = rms < thresh
+    out = []; i = 0; keep = int(max_gap * 100)
+    while i < n:
+        if sil[i]:
+            j = i
+            while j < n and sil[j]: j += 1
+            run = j - i
+            if run > 28 and i > 0 and j < n:   # interior gap only
+                out.append(x[i * hop:(i + keep) * hop])
+            else: out.append(x[i * hop:j * hop])
+            i = j
+        else:
+            j = i
+            while j < n and not sil[j]: j += 1
+            out.append(x[i * hop:j * hop]); i = j
+    out.append(x[n * hop:])
+    return np.concatenate(out)
+
+
 def norm_tok(s):
     return re.sub(r'[^a-z0-9]', '', s.lower())
 
@@ -75,7 +98,7 @@ def build(specpath, do_render=False):
     clips = []
     for i, sc in enumerate(scenes):
         wavp = os.path.join(V, 's%02d.wav' % (i + 1))
-        win = (sc['t1'] - sc['t0']) - vo_off + 0.2
+        win = 1e9 if spec.get('auto_time') else (sc['t1'] - sc['t0']) - vo_off + 0.2
         sp = spec.get('speed', 1.0)
         txt = spoken(sc.get('tts', sc['vo']))
         for attempt in range(3):
@@ -85,9 +108,21 @@ def build(specpath, do_render=False):
             d = len(read_wav(wavp)) / SR
             if d <= win or sp >= 1.28: break
             sp = min(1.3, sp * d / win * 1.02)
+        if spec.get('auto_time'):
+            xt = tighten(read_wav(wavp)); write_wav(wavp, xt); d = len(xt) / SR
         sc['_vo_dur'] = d
         print('scene', i + 1, 'vo %.2fs window %.2fs speed %.2f' % (d, win, sp), flush=True)
         clips.append(wavp)
+
+    if spec.get('auto_time'):   # scene lengths follow the narration: no overlaps, no dead air
+        at = spec['auto_time']; cur = 0.0
+        for sc in scenes:
+            need = vo_off + sc['_vo_dur'] + at.get('tail', 0.6)
+            dur = max(at.get('min', 4.0), need)
+            if sc.get('end'): dur = max(at.get('end_hold', 7.0), need + 1.5)
+            sc['t0'] = round(cur, 2); sc['t1'] = round(cur + dur, 2); cur += dur
+        DUR = round(cur, 2); spec['duration'] = DUR
+        print('auto_time total %.1fs' % DUR, [(s_['t0'], s_['t1']) for s_ in scenes], flush=True)
 
     # ---- 2. one VO track, level-matched
     vo = np.zeros(int(DUR * SR) + SR)

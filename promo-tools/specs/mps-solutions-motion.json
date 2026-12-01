@@ -5,7 +5,7 @@
  "motion": true,
  "duration": 74,
  "voice": "am_michael",
- "speed": 1.0,
+ "speed": 1.25,
  "vo_offset": 0.3,
  "music": {
   "root": 220,
@@ -25,7 +25,7 @@
   "max_dur": 3.0,
   "max_chars": 34
  },
- "reuse_vo_from": "mps-solutions-promo-9x16",
+ "reuse_vo_from": null,
  "copy_assets": {
   "mps-white@5x.png": "promo-tools/logos/mps-white@5x.png"
  },
@@ -35,6 +35,11 @@
   "w": 190
  },
  "note": "Illustrative visuals",
+ "auto_time": {
+  "tail": 0.45,
+  "min": 4.0,
+  "end_hold": 7.5
+ },
  "end_card": {
   "logo": {
    "src": "assets/mps-white@5x.png",

@@ -75,7 +75,7 @@ save('mclink-ph-followme', base('mclink-ph-followme', 'mclink-ph-followme-motion
 v = ct('mps-solutions')
 mlogo = {'src': 'assets/mps-white@5x.png', 'chip': False, 'w': 190}
 save('mps-solutions', base('mps-solutions', 'mps-solutions-motion', 'mps-solutions-motion-9x16', 'MPS_Solutions_Motion_9x16_74s', 'am_michael', MUS(220, 70, [0, 5, 9, 7]), CAPW,
- copy_assets={'mps-white@5x.png': LG + 'mps-white@5x.png'}, logo=mlogo, note='Illustrative visuals',
+ copy_assets={'mps-white@5x.png': LG + 'mps-white@5x.png'}, logo=mlogo, note='Illustrative visuals', reuse_vo_from=None, speed=1.25, auto_time={'tail': 0.45, 'min': 4.0, 'end_hold': 7.5},
  end_card={'logo': {'src': 'assets/mps-white@5x.png', 'chip': False, 'w': 440}, 'title': 'Your technology partner for **SMEs.**', 'button': 'Enquire Today!', 'contacts': CTA_MPS, 'mbs': 0.62, 'skyTop': 1480, 'skyH': 330, 'title_h': 250, 'title_fs': 74},
  scenes=[
   S(0, 6, v[0]['vo'], 'Running a business means **juggling.**', sub='Finance, stock, invoices, IT and people', vis=[{'type': 'ring', 'icon': 'building', 'dy': 300, 'r': 230, 'orbit': ['coin', 'box', 'doc', 'server', 'users']}]),
